@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#07101f"><title>Why iPhone Looks So Good — Six Design Secrets</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="ambient"></div>
+<main class="app">
+  <header class="topbar"><a class="brand" href="#"><span>◉</span> INTERFACE / LAB</a><div class="topmeta">DESIGN SECRETS <i></i> 06 EXPERIMENTS</div></header>
+  <section class="hero"><div class="eyebrow"><i></i> VISUAL DESIGN / MICRO DETAILS</div><h1>Why iPhone<br><em>looks so good.</em></h1><p>Six small interface decisions. Switch each secret on and off to see how the details change the whole experience.</p></section>
+  <nav class="secret-nav" aria-label="Six design secrets">
+    <button class="secret-tab active" data-secret="glass"><b>01</b><span>Frosted glass</span></button>
+    <button class="secret-tab" data-secret="corners"><b>02</b><span>Concentric corners</span></button>
+    <button class="secret-tab" data-secret="centre"><b>03</b><span>Optical centre</span></button>
+    <button class="secret-tab" data-secret="type"><b>04</b><span>Tight big type</span></button>
+    <button class="secret-tab" data-secret="icons"><b>05</b><span>Matched icons</span></button>
+    <button class="secret-tab" data-secret="island"><b>06</b><span>The island</span></button>
+  </nav>
+  <section class="workbench">
+    <div class="work-head"><div><div class="eyebrow" id="secretNumber">SECRET 01 — FROSTED GLASS</div><h2 id="secretTitle">The bar is <em>glass.</em></h2><p id="secretDescription">Blur the content behind a translucent bar, while keeping its labels crisp.</p></div>
+      <button class="toggle on" id="secretToggle" aria-pressed="true"><span id="toggleText">SECRET ON</span><i></i></button>
+    </div>
+    <div class="demo-stage" id="demoStage">
+      <div class="scene scene-glass active" data-scene="glass">
+        <div class="gallery-grid">
+          <div class="art a1"><i></i></div><div class="art a2"><i></i></div><div class="art a3"><i></i></div><div class="art a4"><i></i></div><div class="art a5"><i></i></div><div class="art a6"><i></i></div>
+        </div>
+        <div class="bottom-bar" id="glassBar">
+          <div class="nav-item"><span class="nav-icon">⌂</span><b>Home</b></div><div class="nav-item selected"><span class="nav-icon">⌕</span><b>Search</b></div><div class="nav-item"><span class="nav-icon">♡</span><b>Saved</b></div><div class="nav-item"><span class="nav-icon">♙</span><b>You</b></div>
+        </div>
+        <div class="glass-caption">30 px <span>blur behind, labels stay clean</span></div>
+      </div>
+      <div class="scene scene-corners" data-scene="corners">
+        <div class="outer-card" id="outerCard"><div class="inner-card" id="innerCard"><div class="landscape"><i class="moon"></i></div><div class="place"><b>Midnight City</b></div></div></div>
+        <div class="dimension-label" id="cornerLabel">✓ INNER 24 PX</div><div class="math-caption" id="cornerMath">36 − 12 = 24 <span>outer minus padding</span></div>
+      </div>
+      <div class="scene scene-centre" data-scene="centre">
+        <div class="player-card"><div class="play-area"><div class="play-circle" id="playCircle"><span class="play-triangle"></span></div><span class="centre-guide"></span></div><b>Midnight City</b><small>Now playing</small><div class="equalizer"><i></i><i></i><i></i><i></i><i></i></div></div>
+        <div class="centre-label" id="centreLabel">✓ +11 PX <span>nudged onto its visual centre</span></div>
+      </div>
+      <div class="scene scene-type" data-scene="type">
+        <div class="lockscreen" id="lockscreen"><div class="date">Wednesday, 11 November</div><div class="clock">9:41</div><div class="notifications"><div class="notification"><i class="app-icon blue"></i><span><b>Messages</b><small>See you at the station</small></span></div><div class="notification"><i class="app-icon pink"></i><span><b>Calendar</b><small>Design review at 10:00</small></span></div></div></div>
+        <div class="type-label" id="typeLabel">✓ TRACKING −6 PX <span>the time reads as one shape</span></div>
+      </div>
+      <div class="scene scene-icons" data-scene="icons">
+        <div class="settings-card"><h3>Settings</h3><div class="settings-row"><span class="setting-icon"><svg viewBox="0 0 24 24"><path d="M2 8.8a16 16 0 0 1 20 0M5.5 12.3a10.5 10.5 0 0 1 13 0M9 15.8a5 5 0 0 1 6 0M12 19h.01"/></svg></span><b>Wi-Fi</b><small>Home</small><i>›</i></div>
+          <div class="settings-row"><span class="setting-icon"><svg viewBox="0 0 24 24"><path d="M7 7l10 10-5 5V2l5 5L7 17"/></svg></span><b>Bluetooth</b><small>On</small><i>›</i></div>
+          <div class="settings-row"><span class="setting-icon"><svg viewBox="0 0 24 24"><path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></svg></span><b>Notifications</b><small></small><i>›</i></div>
+          <div class="settings-row"><span class="setting-icon"><svg viewBox="0 0 24 24"><path d="M3 9v6h4l5 4V5L7 9H3zm13-1a6 6 0 0 1 0 8m2-11a10 10 0 0 1 0 14"/></svg></span><b>Sounds</b><small></small><i>›</i></div>
+          <div class="settings-row"><span class="setting-icon"><svg viewBox="0 0 24 24"><path d="M20 15.5A8.5 8.5 0 0 1 8.5 4 8.5 8.5 0 1 0 20 15.5z"/></svg></span><b>Focus</b><small></small><i>›</i></div>
+          <div class="settings-row"><span class="setting-icon"><svg viewBox="0 0 24 24"><rect x="2" y="7" width="18" height="10" rx="2"/><path d="M22 10v4"/></svg></span><b>Battery</b><small>82%</small><i>›</i></div>
+        </div>
+        <div class="icon-label" id="iconLabel">✓ 2.4 PX = TEXT 600 <span>stroke matches weight 600</span></div>
+      </div>
+      <div class="scene scene-island" data-scene="island">
+        <div class="phone-wallpaper"><div class="island-pill" id="islandPill"><div class="island-leading">◴</div><div class="island-info"><small>Timer</small><b id="timerValue">4:57</b></div><div class="island-progress"></div><div class="island-trailing"></div></div><div class="app-grid" id="appGrid"></div></div>
+        <div class="island-label" id="islandLabel">✓ GROWS FROM THE PILL <span>1 shape stretches, then settles</span></div>
+        <button class="replay-island" id="replayIsland">↻ Replay expansion</button>
+      </div>
+    </div>
+    <div class="work-foot"><span id="instruction">Toggle the secret to compare flat navigation with frosted glass.</span><span class="source-note">INTERACTIVE DEMO</span></div>
+  </section>
+  <section class="principles"><div class="eyebrow">THE SIX SECRETS</div><h2>Details are the<br><em>design system.</em></h2><div class="principle-list" id="principleList"></div></section>
+  <footer><span>WHY IPHONE LOOKS SO GOOD / SIX DESIGN SECRETS</span><span>HTML · CSS · JAVASCRIPT</span></footer>
+</main>
+<script src="app.js"></script>
+</body></html>
